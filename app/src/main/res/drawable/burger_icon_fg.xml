@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Bun Atas -->
+    <path
+        android:fillColor="#F4C67A"
+        android:pathData="M20,45c0,-15 20,-25 34,-25s34,10 34,25l0,5l-68,0z"/>
+
+    <!-- Wijen -->
+    <path
+        android:fillColor="#E8B55A"
+        android:pathData="M40,33h4v3h-4z"/>
+    <path
+        android:fillColor="#E8B55A"
+        android:pathData="M50,30h4v3h-4z"/>
+    <path
+        android:fillColor="#E8B55A"
+        android:pathData="M60,33h4v3h-4z"/>
+    <path
+        android:fillColor="#E8B55A"
+        android:pathData="M70,30h4v3h-4z"/>
+
+    <!-- Daging -->
+    <path
+        android:fillColor="#8B4A2B"
+        android:pathData="M20,55h68v10h-68z"/>
+
+    <!-- Keju -->
+    <path
+        android:fillColor="#FFD84D"
+        android:pathData="M20,65h68v8h-68z"/>
+
+    <!-- Sayur -->
+    <path
+        android:fillColor="#6BBF59"
+        android:pathData="M20,73h68v7h-68z"/>
+
+    <!-- Bun Bawah -->
+    <path
+        android:fillColor="#E9B66A"
+        android:pathData="M20,80h68v10h-68z"/>
+
+</vector>

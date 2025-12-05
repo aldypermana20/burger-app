@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Style/Tema dasar aplikasi Anda (sudah ada) -->
+    <style name="Base.Theme.Burgerapp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- ... kustomisasi tema Anda ... -->
+    </style>
+
+    <style name="Theme.Burgerapp" parent="Base.Theme.Burgerapp" />
+
+    <!-- ==================================================== -->
+    <!-- ==        TAMBAHKAN BLOK STYLE DI BAWAH INI         == -->
+    <!-- ==================================================== -->
+    <style name="AlertDialogTheme_Destructive" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <!-- Mengubah warna tombol aksi (OK, Hapus, dll) menjadi merah -->
+        <item name="colorPrimary">@android:color/holo_red_dark</item>
+
+        <!-- (Opsional) Mengubah warna judul dialog agar sesuai -->
+        <item name="colorOnSurface">@android:color/black</item>
+    </style>
+
+</resources>
